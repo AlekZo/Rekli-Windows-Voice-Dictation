@@ -22,7 +22,7 @@ Rekli v1.4.0 offers three local models.
 | [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) | Multilingual dictation with punctuation and capitalization. The model supports 21 languages, including Russian and English. Rekli uses the CPU ONNX export. |
 | [Parakeet TDT v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | The default choice for multilingual dictation with automatic language selection. NVIDIA lists 25 languages, including English and Russian. |
 
-Change models in **Settings → Speech**. TinyASR requires a language selection. GigaAM and Parakeet can detect the language automatically. Punctuation and capitalization depend on the model and recording.
+In **Settings → Speech**, choose **1. Speech model** first, then choose **2. Recognition language**. TinyASR downloads the pack for the selected language. GigaAM offers 21 language codes, and Parakeet detects the language automatically. Punctuation and capitalization depend on the model and recording.
 
 ## Project at a glance
 
