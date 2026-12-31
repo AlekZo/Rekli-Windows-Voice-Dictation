@@ -8,11 +8,11 @@ The main advantage is **fully offline dictation on your CPU**. After a one-time 
 
 Cloud recognition is optional. If you prefer an external service, you can select Groq, OpenAI, or a custom OpenAI-compatible transcription API. The local speech engines are complete recognition backends, not a demo or a fallback that requires a cloud account.
 
-[Download Rekli.exe](https://github.com/AlekZo/Rekli/releases/latest/download/Rekli.exe) · [Release notes](https://github.com/AlekZo/Rekli/releases/latest) · [Report an issue](https://github.com/AlekZo/Rekli/issues)
+[Download Rekli.exe](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/releases/latest/download/Rekli.exe) · [Release notes](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/releases/latest) · [Report an issue](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/issues)
 
 ## Quick start
 
-1. Run **Rekli.exe**. A prebuilt executable includes Python and the application dependencies. [Published releases](https://github.com/AlekZo/Rekli/releases/latest) are hosted on GitHub.
+1. Run **Rekli.exe**. A prebuilt executable includes Python and the application dependencies. [Published releases](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/releases/latest) are hosted on GitHub.
 2. Follow the **Setup wizard**: choose English or Russian. This sets both the interface and the initial recognition language.
 3. Choose **Parakeet TDT v3** (recommended by default) and click **Download model**. The model downloads once and then works offline.
 4. Choose a microphone, click **Test microphone**, and speak until the live meter confirms a signal.
@@ -140,7 +140,7 @@ Enable **Start automatically when Windows starts** in **Settings → Behavior** 
 
 ## Updates
 
-Rekli checks the [releases page](https://github.com/AlekZo/Rekli/releases) at startup (at most every 6 hours; turn it off in **Settings → Behavior → Updates**). **Check for updates…** in the tray menu checks on demand. When a newer version exists, choose **Install update** in the tray menu: Rekli asks first, downloads `Rekli.exe`, verifies its SHA-256 against the release, replaces itself and restarts. Settings, credentials and models are kept, and Rekli reports the new version after restarting. Nothing is installed without your confirmation. You can also download any release manually and compare it with `SHA256SUMS.txt`.
+Rekli checks the [releases page](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/releases) at startup (at most every 6 hours; turn it off in **Settings → Behavior → Updates**). **Check for updates…** in the tray menu checks on demand. When a newer version exists, choose **Install update** in the tray menu: Rekli asks first, downloads `Rekli.exe`, verifies its SHA-256 against the release, replaces itself and restarts. Settings, credentials and models are kept, and Rekli reports the new version after restarting. Nothing is installed without your confirmation. You can also download any release manually and compare it with `SHA256SUMS.txt`.
 
 ## Optional NanoKVM output
 
@@ -182,4 +182,4 @@ Microphone references: [PortAudio error definitions](https://portaudio.com/docs/
 
 Rekli is provided as is, without warranty. Dependencies and downloaded models keep their own licenses. Built with PySide6, sounddevice, NumPy, sherpa-onnx, Parakeet, Whisper, Moonshine, and Vosk/Zipformer.
 
-[Report an issue](https://github.com/AlekZo/Rekli/issues) or [support development](https://boosty.to/donate_zotov/donate).
+[Report an issue](https://github.com/AlekZo/Rekli-Windows-Voice-Dictation/issues) or [support development](https://boosty.to/donate_zotov/donate).
