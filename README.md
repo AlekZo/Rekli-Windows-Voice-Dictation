@@ -7,7 +7,7 @@ Press a hotkey, speak, and Rekli types into the Windows app you were using. Spee
 ## Quick start
 
 1. Download and run **Rekli.exe** on a Windows 10 or 11 x64 PC.
-2. In the setup wizard, select and download a speech model, test your microphone, and save your settings.
+2. In the setup wizard, choose your interface language. On the speech page, select a model and recognition language, then click **Download model**. Test your microphone and save your settings.
 3. Focus the text field where you want to dictate. Press **Ctrl+Alt+Space**, speak, then press it again or click **Stop & Insert**.
 
 Open the tray menu to change the shortcut, reopen the setup wizard, or recover recognized text if the target app blocks insertion.
